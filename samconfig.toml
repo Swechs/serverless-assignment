@@ -1,0 +1,12 @@
+version = 0.1
+[default.deploy]
+[default.deploy.parameters]
+stack_name = "my-first-serverless-function"
+resolve_s3 = true
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+region = "eu-central-1"
+s3_prefix = "my-first-serverless-function"
+image_repositories = []
+
+
